@@ -1,0 +1,19 @@
+{
+	"request":{
+		"method": "GET",
+		"urlPathPattern": "/api/category/2",
+		"queryParameters":{
+			"id":{
+				"equalTo":"1"
+			}
+		}
+
+	},
+	"response":{
+		"status": "200",
+		"headers":{
+			"Content-Type":"application/json"
+		},
+		"bodyFileName":"demostoreresponse.json"
+	}
+}

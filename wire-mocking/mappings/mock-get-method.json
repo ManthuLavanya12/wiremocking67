@@ -1,0 +1,11 @@
+{
+	"request":{
+		"method": "GET",
+		"url": "/welcome"
+
+	},
+	"response":{
+		"status": "200",
+		"body":"Welcome to world of mocking"
+	}
+}

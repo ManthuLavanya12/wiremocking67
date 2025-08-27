@@ -1,0 +1,14 @@
+{
+	"request":{
+		"method": "GET",
+		"url": "/api/category/1"
+
+	},
+	"response":{
+		"status": "200",
+		"headers":{
+			"Content-Type":"application/json"
+		},
+		"body":"{\"id\":1,\"name\":\"lava\",\"slug\":\"R\",\"sorting\":1}"
+	}
+}

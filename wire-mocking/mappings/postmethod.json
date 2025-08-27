@@ -1,0 +1,30 @@
+{
+	"request":{
+		"method": "POST",
+		"url": "/api/category/1",
+				"headers":{
+			"Content-Type":{
+				"equalTo":"application/json"
+		}
+	},
+
+		"bodyPatterns":[{
+			"equalToJson":{
+				"id":1,
+				"name":"lava",
+				"slug":"R",
+				"sorting":1
+
+
+		}
+	}]
+
+	},
+	"response":{
+		"status": "201",
+		"headers":{
+			"Content-Type":"application/json"
+		},
+		"body":"{\"id\":1,\"name\":\"lava\",\"slug\":\"R\",\"sorting\":2}"
+	}
+}
